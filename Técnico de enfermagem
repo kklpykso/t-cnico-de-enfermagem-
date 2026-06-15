@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Processo Seletivo - Técnico(a) de Enfermagem</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px 0;
+}
+
+.section{
+    background:white;
+    margin:20px 0;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.section h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:left;
+}
+
+table th{
+    background:#0d6efd;
+    color:white;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.question{
+    margin-bottom:15px;
+    padding:12px;
+    background:#f8f9fa;
+    border-radius:8px;
+}
+
+.answer{
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🩺 Processo Seletivo</h1>
+    <p>Técnico(a) de Enfermagem</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Objetivo</h2>
+        <p>
+            Selecionar profissionais qualificados para atuar na assistência aos pacientes,
+            garantindo um atendimento seguro, ético, humanizado e de qualidade.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>📅 Cronograma</h2>
+
+        <table>
+            <tr>
+                <th>Horário</th>
+                <th>Atividade</th>
+            </tr>
+            <tr>
+                <td>08h00 às 08h15</td>
+                <td>Recepção dos candidatos, credenciamento e apresentação da vaga</td>
+            </tr>
+            <tr>
+                <td>08h15 às 09h00</td>
+                <td>Prova Técnica</td>
+            </tr>
+            <tr>
+                <td>09h00 às 09h45</td>
+                <td>Avaliação Prática</td>
+            </tr>
+            <tr>
+                <td>09h45 às 10h30</td>
+                <td>Dinâmica em Grupo</td>
+            </tr>
+            <tr>
+                <td>10h30 às 11h30</td>
+                <td>Entrevistas Individuais</td>
+            </tr>
+            <tr>
+                <td>11h30 às 12h00</td>
+                <td>Correção e Divulgação dos Resultados</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>📝 Prova Técnica</h2>
+
+        <p><strong>Tempo:</strong> 45 minutos</p>
+
+        <h3>Conteúdo</h3>
+        <ul>
+            <li>Sinais vitais</li>
+            <li>Administração de medicamentos</li>
+            <li>Biossegurança</li>
+            <li>Ética profissional</li>
+            <li>Primeiros socorros</li>
+            <li>Assistência ao paciente</li>
+        </ul>
+
+        <h3 style="margin-top:20px;">Questões</h3>
+
+        <div class="question">
+            1. Qual é a temperatura corporal considerada normal em um adulto?<br>
+            a) 34°C a 35°C<br>
+            b) 36°C a 37,5°C<br>
+            c) 38°C a 39°C<br>
+            d) 40°C a 41°C<br>
+            <span class="answer">Resposta: B</span>
+        </div>
+
+        <div class="question">
+            2. Qual é a principal função dos EPIs?<br>
+            <span class="answer">Resposta: B</span>
+        </div>
+
+        <div class="question">
+            3. Antes e após qualquer procedimento, o técnico de enfermagem deve:<br>
+            <span class="answer">Resposta: B</span>
+        </div>
+
+        <div class="question">
+            4. O que significa a sigla PA?<br>
+            <span class="answer">Resposta: A</span>
+        </div>
+
+        <div class="question">
+            5. Qual profissional supervisiona a equipe de técnicos de enfermagem?<br>
+            <span class="answer">Resposta: C</span>
+        </div>
+
+        <div class="question">
+            6. Qual destes sinais pode indicar febre?<br>
+            <span class="answer">Resposta: C</span>
+        </div>
+
+        <div class="question">
+            7. Em uma emergência, a primeira atitude deve ser:<br>
+            <span class="answer">Resposta: B</span>
+        </div>
+
+        <div class="question">
+            8. O prontuário do paciente é:<br>
+            <span class="answer">Resposta: A</span>
+        </div>
+
+        <div class="question">
+            9. O uso de luvas substitui a higienização das mãos?<br>
+            <span class="answer">Resposta: B</span>
+        </div>
+
+        <div class="question">
+            10. A ética profissional exige:<br>
+            <span class="answer">Resposta: A</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🩺 Avaliação Prática</h2>
+
+        <h3>Estação 1 – Aferição da Pressão Arterial</h3>
+
+        <ol>
+            <li>Higienizar as mãos</li>
+            <li>Apresentar-se ao paciente</li>
+            <li>Posicionar corretamente</li>
+            <li>Colocar o manguito</li>
+            <li>Posicionar o estetoscópio</li>
+            <li>Insuflar e desinsuflar</li>
+            <li>Identificar os valores</li>
+            <li>Informar o resultado</li>
+            <li>Registrar os dados</li>
+        </ol>
+
+        <h3 style="margin-top:20px;">Estação 2 – Uso Correto dos EPIs</h3>
+
+        <h4>Colocação</h4>
+        <ol>
+            <li>Higienizar as mãos</li>
+            <li>Vestir o avental</li>
+            <li>Colocar a máscara</li>
+            <li>Óculos ou face shield</li>
+            <li>Luvas</li>
+        </ol>
+
+        <h4 style="margin-top:15px;">Retirada</h4>
+        <ol>
+            <li>Retirar as luvas</li>
+            <li>Higienizar as mãos</li>
+            <li>Retirar os óculos</li>
+            <li>Retirar o avental</li>
+            <li>Retirar a máscara</li>
+            <li>Higienizar as mãos novamente</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>👥 Dinâmica em Grupo</h2>
+
+        <p><strong>Dinâmica:</strong> Atendimento Humanizado</p>
+
+        <p>
+            Um paciente idoso chega ao hospital para realizar uma cirurgia simples,
+            demonstrando medo e ansiedade.
+        </p>
+
+        <h3>Competências Avaliadas</h3>
+        <ul>
+            <li>Comunicação</li>
+            <li>Empatia</li>
+            <li>Trabalho em equipe</li>
+            <li>Liderança</li>
+            <li>Resolução de problemas</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📋 Entrevista Individual</h2>
+
+        <ol>
+            <li>Por que você escolheu a área da enfermagem?</li>
+            <li>Como lida com situações de pressão?</li>
+            <li>Conte uma experiência em equipe.</li>
+            <li>Como agiria diante de um paciente agressivo?</li>
+            <li>O que significa atendimento humanizado?</li>
+            <li>Quais características fazem de você um bom técnico?</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>🏆 Premiação</h2>
+
+        <h3>🥇 1º Lugar</h3>
+        <ul>
+            <li>Contratação para a vaga</li>
+            <li>Certificado de destaque</li>
+        </ul>
+
+        <h3 style="margin-top:15px;">🏅 Demais Participantes</h3>
+        <ul>
+            <li>Certificado de participação</li>
+            <li>Banco de talentos da instituição</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📊 Critérios de Aprovação</h2>
+
+        <table>
+            <tr>
+                <th>Etapa</th>
+                <th>Peso</th>
+            </tr>
+            <tr>
+                <td>Prova Técnica</td>
+                <td>40%</td>
+            </tr>
+            <tr>
+                <td>Avaliação Prática</td>
+                <td>35%</td>
+            </tr>
+            <tr>
+                <td>Dinâmica em Grupo</td>
+                <td>15%</td>
+            </tr>
+            <tr>
+                <td>Entrevista Individual</td>
+                <td>10%</td>
+            </tr>
+        </table>
+
+        <h3 style="margin-top:20px;">
+            Nota mínima para aprovação: 70 pontos
+        </h3>
+    </div>
+
+</div>
+
+<footer>
+    Processo Seletivo Técnico(a) de Enfermagem © 2026
+</footer>
+
+</body>
+</html>
